@@ -1,0 +1,17 @@
+[
+  "17464",
+  {
+    "bits": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "visibleOnes": 2,
+    "expectedArrangements": 6,
+    "expected": [
+      "conditional rank",
+      "duplicate rejected"
+    ]
+  }
+]
