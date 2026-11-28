@@ -1,0 +1,280 @@
+[
+  {
+    "batchId": "B0-allzero",
+    "ones": 0,
+    "length": 5,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 0
+      },
+      {
+        "seq": 1,
+        "bit": 0
+      },
+      {
+        "seq": 2,
+        "bit": 0
+      },
+      {
+        "seq": 3,
+        "bit": 0
+      },
+      {
+        "seq": 4,
+        "bit": 0
+      }
+    ]
+  },
+  {
+    "batchId": "B1-advisory",
+    "ones": 6,
+    "length": 10,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 1
+      },
+      {
+        "seq": 2,
+        "bit": 1
+      },
+      {
+        "seq": 1,
+        "bit": 1
+      },
+      {
+        "seq": 0,
+        "bit": 1
+      },
+      {
+        "seq": 3,
+        "bit": 1
+      },
+      {
+        "seq": 4,
+        "bit": 1
+      },
+      {
+        "seq": 5,
+        "bit": 0
+      },
+      {
+        "seq": 6,
+        "bit": 1
+      },
+      {
+        "seq": 7,
+        "bit": 0
+      },
+      {
+        "seq": 8,
+        "bit": 0
+      },
+      {
+        "seq": 9,
+        "bit": 0
+      }
+    ]
+  },
+  {
+    "batchId": "B2-critical",
+    "ones": 6,
+    "length": 12,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 1
+      },
+      {
+        "seq": 1,
+        "bit": 1
+      },
+      {
+        "seq": 2,
+        "bit": 1
+      },
+      {
+        "seq": 3,
+        "bit": 1
+      },
+      {
+        "seq": 4,
+        "bit": 1
+      },
+      {
+        "seq": 5,
+        "bit": 1
+      },
+      {
+        "seq": 6,
+        "bit": 0
+      },
+      {
+        "seq": 7,
+        "bit": 0
+      },
+      {
+        "seq": 8,
+        "bit": 0
+      },
+      {
+        "seq": 9,
+        "bit": 0
+      },
+      {
+        "seq": 10,
+        "bit": 0
+      },
+      {
+        "seq": 11,
+        "bit": 0
+      }
+    ]
+  },
+  {
+    "batchId": "B3-censored",
+    "ones": 5,
+    "length": 14,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 1
+      },
+      {
+        "seq": 1,
+        "bit": 1
+      },
+      {
+        "seq": 2,
+        "bit": 1
+      },
+      {
+        "seq": 3,
+        "bit": null
+      },
+      {
+        "seq": 4,
+        "bit": null
+      },
+      {
+        "seq": 5,
+        "bit": 0
+      },
+      {
+        "seq": 6,
+        "bit": 0
+      },
+      {
+        "seq": 7,
+        "bit": 0
+      },
+      {
+        "seq": 8,
+        "bit": 0
+      },
+      {
+        "seq": 9,
+        "bit": 0
+      },
+      {
+        "seq": 10,
+        "bit": 0
+      },
+      {
+        "seq": 11,
+        "bit": 0
+      },
+      {
+        "seq": 12,
+        "bit": 0
+      },
+      {
+        "seq": 13,
+        "bit": 1
+      }
+    ]
+  },
+  {
+    "batchId": "B4-conflict",
+    "ones": 3,
+    "length": 6,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 1
+      },
+      {
+        "seq": 0,
+        "bit": 0
+      },
+      {
+        "seq": 1,
+        "bit": 1
+      },
+      {
+        "seq": 2,
+        "bit": 1
+      },
+      {
+        "seq": 3,
+        "bit": 0
+      },
+      {
+        "seq": 4,
+        "bit": 0
+      },
+      {
+        "seq": 5,
+        "bit": 0
+      }
+    ]
+  },
+  {
+    "batchId": "B5-adjacent-restart",
+    "ones": 5,
+    "length": 10,
+    "records": [
+      {
+        "seq": 0,
+        "bit": 0
+      },
+      {
+        "seq": 1,
+        "bit": 0
+      },
+      {
+        "seq": 2,
+        "bit": 0
+      },
+      {
+        "seq": 3,
+        "bit": 0
+      },
+      {
+        "seq": 4,
+        "bit": 0
+      },
+      {
+        "seq": 5,
+        "bit": 1
+      },
+      {
+        "seq": 6,
+        "bit": 1
+      },
+      {
+        "seq": 7,
+        "bit": 1
+      },
+      {
+        "seq": 8,
+        "bit": 1
+      },
+      {
+        "seq": 9,
+        "bit": 1
+      }
+    ]
+  }
+]
